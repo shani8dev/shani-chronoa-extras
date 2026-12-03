@@ -125,7 +125,7 @@ def _glxinfo() -> Tuple[Optional[str], str]:
     "there is no renderer". All three are reported by name.
     """
     if shutil.which("glxinfo") is None:
-        return None, ("glxinfo is not installed. Measured on a real ShaniOS "
+        return None, ("glxinfo is not installed. Measured on a real Shani OS "
                       "install: /usr/bin/glxinfo is owned by mesa-utils "
                       "9.0.0-7 - not mesa, and not mesa-demos.")
     if not os.environ.get("DISPLAY"):
